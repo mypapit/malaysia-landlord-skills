@@ -1,0 +1,4 @@
+interface:
+  display_name: "Malaysia Landlord Advisor"
+  short_description: "Protect Malaysian landlords and draft tenancy documents"
+  default_prompt: "Use $malaysia-landlord to review my tenancy agreement for risks and calculate signing costs."
