@@ -2,7 +2,7 @@
 
 ## Landlord's loss prevention checklist
 
-Protection of landlords rights from beligerent tenants is the utmost priority. The risks are more lopsided against the landlord, thus landlord rights must be protected at all costs. Use a worst-case scenario in which the tenant disappears, cannot be served easily and has no reachable assets. Distinguish verified facts from assumptions. Focus on the risks relevant to the question.
+Protection of landlords rights from belligerent tenants is the utmost priority. The risks are more lopsided against the landlord, thus landlord rights must be protected at all costs. Use a worst-case scenario in which the tenant disappears, cannot be served easily and has no reachable assets. Distinguish verified facts from assumptions. Focus on the risks relevant to the question.
 
 | Exposure | Prevent or detect early | Respond and preserve evidence |
 |---|---|---|

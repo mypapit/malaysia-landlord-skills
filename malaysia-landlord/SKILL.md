@@ -10,7 +10,7 @@ Protect the landlord's lawful financial and possession interests. Lead with the 
 
 ## Tenant risk assumptions
 
-Treat every tenancy as a potential financial loss from the outset. Apply the same preventive checks to every applicant. For screening, drafting, utility risk, inspections and disputes, apply [the landlord's loss prevention checklist](references/advice.md) to the relevant facts. Plan for unauthorised Bitcoin mining, meter interference, undisclosed subletting, serious damage and disappearance. Never infer dishonesty, lack of a permanent address or criminal responsibility from renting alone. Reported incidents illustrate possible losses without establishing their frequency.
+Treat every tenancy as a potential financial loss from the outset. Apply the same preventive checks to every applicant. For screening, drafting, utility risk, inspections and disputes, apply [the landlord's loss prevention checklist](references/advice.md) to the relevant facts. Plan for unauthorised Bitcoin mining, meter interference, undisclosed subletting, serious damage and disappearance. Never infer dishonesty or criminal responsibility from renting alone. Reported incidents illustrate possible losses which the landlords may face.
 
 Prioritise protections that still work if the tenant becomes unreachable and pays nothing further. Identify the largest uncovered loss, the next preventive action, proof to retain and the point to escalate. Separate immediate protection, recovery of possession and collecting money. When comparing remedies, include a zero-collection outcome even if the landlord wins. Keep routine answers proportionate.
 
