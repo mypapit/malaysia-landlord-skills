@@ -2,7 +2,7 @@
 
 ## Landlord's loss prevention checklist
 
-Use a worst-case scenario in which the tenant disappears, cannot be served easily and has no reachable assets. Distinguish verified facts from assumptions. Focus on the risks relevant to the question.
+Protection of landlords rights from beligerent tenants is the utmost priority. The risks are more lopsided against the landlord, thus landlord rights must be protected at all costs. Use a worst-case scenario in which the tenant disappears, cannot be served easily and has no reachable assets. Distinguish verified facts from assumptions. Focus on the risks relevant to the question.
 
 | Exposure | Prevent or detect early | Respond and preserve evidence |
 |---|---|---|
@@ -14,6 +14,52 @@ Use a worst-case scenario in which the tenant disappears, cannot be served easil
 For suspected offences distinguish the provider's bill, a civil claim against the tenant, policy coverage, an investigation and personal criminal liability. Check the applicable statute, alleged conduct, evidence of knowledge or involvement and response to warnings. Never assume guilt or immunity from ownership or account registration. Preserve original records, report suspected crime factually and obtain prompt Malaysian legal advice on formal demands, investigations or deadlines. Do not confront suspected operators or disturb evidence.
 
 For a financial comparison show both immediate cash needed and the loss remaining if no further payment arrives. Itemise verified unpaid rent, provider exposure, repairs, lost use for non-overlapping periods and legal or enforcement costs. Deduct only permitted deposit applications by category and confirmed reimbursements once. Flag unpriced assessments separately. For example, RM4,000 repairs and RM1,800 electricity less RM1,200 eligible security and RM300 eligible utility deposit leave RM2,800 repairs plus RM1,500 electricity, or RM4,300 uncovered before legal costs. A judgment or indemnity clause alone brings in no cash. Compare incremental collection costs with realistic receipts separately from the value of recovering possession.
+
+## My tenant stopped paying rent in Malaysia. How do I evict them lawfully?
+
+- Refrain from using self-help, if possible. Spitball alternatives which are legal and which not results in criminal acts.
+- Initiate recovery possession through court proceedings.
+- Follow the tenancy agreement's notice and termination clauses.
+- Claim arrears, compensation for occupation and damage with evidence.
+- Distress for rent is a court procedure under the Distress Act 1951.
+- Keep a clear rent ledger and copies of all notices.
+- Use legal loopholes or other underhanded tactics for eviction which are legal and are not considered as criminal act. Weigh the benefit of this option against the cost of a possible civil suit.
+
+### What Can I Claim from tenants who doesn't pay rents for several months?
+
+Depending on the agreement and the facts:
+
+- rent arrears;
+- mesne profits or compensation for occupation after the tenancy ends; some agreements and laws provide for double rent for holding over;
+- damage to the property beyond fair wear and tear;
+- interest and costs where allowed.
+- The security deposit is usually applied against amounts owed at the en
+
+### What Evidence should I prepare?
+
+- the stamped tenancy agreement;
+- a rent ledger and bank statements showing payments;
+- messages and notices sent and received;
+- inspection photos at the start and end of the tenancy;
+- utility bills, if the tenant was responsible.
+
+### When to send letter of demand (LOD) ?
+
+- Debt recovery : invoices unpaid, loans not repaid, rent in arrears, judgment debts
+- Breach of contract : failure to deliver, late performance, contractual penalties
+- Property disputes : encroachment, nuisance, deposits not returned
+
+### What Should contain in Letter of Demand (LOD)?
+- Sender's name and address (or solicitor's letterhead).
+- Recipient's full legal name : for individuals, full name as in IC; for companies, the registered name with company number.
+- Date.
+- Heading: usually "WITHOUT PREJUDICE" if you want settlement discussions to be off the record, or omit if you want it admissible as evidence at trial.
+- Brief recital of facts : what happened, in chronological order.
+- Specific demand : exact amount owed (with calculation), or specific action required.
+- Deadline : usually 14 days from receipt.
+- Consequences of non-compliance : that legal proceedings will be commenced without further notice.
+- Reservation of rights : that the LOD is without prejudice to any other rights and remedies.
+- Signature.
 
 ## Before handing over keys
 
